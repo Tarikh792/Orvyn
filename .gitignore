@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Orvyn Local Data, Models & Browser Session
+.env
+data/*
+models/*
+browser_data/*
+*.mp3
+*.wav
